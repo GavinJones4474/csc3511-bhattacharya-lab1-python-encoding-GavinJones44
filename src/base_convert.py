@@ -26,5 +26,5 @@ def base_convert(value, new_base):
     base2 = int(base2)
     return base2
 
-sol = base_convert(312, 2)
+sol = base_convert(42, 2)
 print(sol)
